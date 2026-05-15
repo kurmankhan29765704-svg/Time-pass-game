@@ -1,0 +1,8 @@
+{
+  "name": "Sky Runner 3D",
+  "description": "An endless runner mobile game inspired by Temple Run. Run, jump, slide, and turn to survive the floating sky temples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
